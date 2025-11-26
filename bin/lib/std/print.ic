@@ -1,0 +1,31 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "Create",
+      "tag": "func",
+      "name": "printn",
+      "pattern": null,
+      "params": [
+        "str",
+        "s"
+      ],
+      "mods": [
+        "public"
+      ],
+      "body": [
+        {
+          "type": "Write",
+          "kind": "write",
+          "target": "console",
+          "exprs": [
+            {
+              "type": "Identifier",
+              "value": "s"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

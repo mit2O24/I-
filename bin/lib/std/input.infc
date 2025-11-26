@@ -1,0 +1,8 @@
+Create <func> input (text) [public] {
+    #if (text == None) {
+        input: console ();
+    }
+    # else {
+        input: console (text);
+    }
+}

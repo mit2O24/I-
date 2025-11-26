@@ -1,0 +1,18 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "If",
+      "cond": {
+        "type": "Raw",
+        "value": "text == None"
+      },
+      "then": [],
+      "else": []
+    },
+    {
+      "type": "Directive",
+      "text": "# else {\n        input: console (text);"
+    }
+  ]
+}
